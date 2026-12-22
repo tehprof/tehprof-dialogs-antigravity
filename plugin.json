@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "tehprof-dialogs",
   "displayName": "TehProf Dialogs",
-  "version": "1.15.1",
-  "description": "Work with your TehProf Dialogs inbox (WhatsApp, Telegram, MAX, calls): who is waiting, callbacks, draft replies, CRM updates. Every send is confirmed by you.",
+  "version": "1.15.2",
+  "description": "Work with your TehProf Dialogs inbox (WhatsApp, Telegram, MAX, calls): who is waiting, callbacks, draft replies, CRM updates. You confirm each send, unless an owner or admin lets one sales connection send on its own.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Summarize my day in TehProf Dialogs: who is waiting and whom to call back",
